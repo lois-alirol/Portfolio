@@ -25,7 +25,6 @@
   color: white;
   margin-top: -30px;
   letter-spacing: 0.1em;
-  text-transform: uppercase;
   display: -webkit-box;
   -webkit-line-clamp: 2;
   line-clamp: 2;
@@ -60,7 +59,6 @@
 
 .blinking-cursor {
   margin-left: 5px;
-  color: #3b82f6;
   animation: blink 1s step-end infinite;
 }
 
