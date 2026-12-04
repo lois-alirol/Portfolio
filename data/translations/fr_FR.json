@@ -39,34 +39,34 @@
       "title": "Mon savoir-faire",
       "front": {
         "title": "Front-end",
-        "description": "Conception d'interfaces web fluide privilégiant l'expérience utilisateur."
+        "description": "La partie visible d'un logiciel avec laquelle les utilisateur intéragissent"
       },
       "back": {
         "title": "Back-end",
-        "description": "Développement d'architectures assurant sécurité, performance et scalabilité des applications."
+        "description": "La partie qui gère le traitement et les échanges de données"
       },
       "databases": {
         "title": "Base de données",
-        "description": "Maitrise de différents systèmes de gestion de base de données."
+        "description": "Le stockage et la gestion des données"
       },
       "tooling": {
         "title": "Outils diverses",
-        "description": "Utilisation d'outils de versionning et d'automatisation nécessaire pour un bon projet."
+        "description": "Pour tester, automatiser et collaborer avec d'autres développeurs"
       }
     },
     "softskills": {
       "title": "Ma façon de travailler",
       "1": {
         "title": "Persévérance",
-        "description": "Je m'implique à fond dans mes projets et je reste présent pour aider les autres, même quand les choses deviennent difficiles ou que le projet stagne."
+        "description": "Je m'implique à fond dans mes projets et j'ai l'habitude de toujours trouver une solution, même quand ça n'avance plus"
       },
       "2": {
         "title": "Prise de décision",
-        "description": "Je prends le temps de bien réfléchir aux choix techniques dès le début pour construire des bases solides et m'éviter des problèmes ou du travail inutile par la suite."
+        "description": "J'analyse toujours la situation avant de passer à l'acte pour pouvoir faire des choix réfléchis pour atteindre mes objectifs rapidement"
       },
       "3": {
         "title": "Ponctualité",
-        "description": "J'organise mes étapes de travail à l'avance et je prévois les imprévus pour rendre mes projets à l'heure, sans stress et avec un résultat propre."
+        "description": "Je sais m'organiser pour être toujours à l'heure, respecter les délais et être disponible au bon moment"
       }
     },
     "education": {
@@ -74,19 +74,19 @@
       "1": {
         "title": "BUT Informatique Graphique",
         "school": "IUT du Puy En Velay",
-        "details": "Formation basée sur le développement appliqué au numérique dans laquelle j'apprends les bases de l'informatiquen, à concevoir des applications et des interfaces visuelles."
+        "details": "Formation basée sur le développement appliqué au numérique et au développement éco-responsable. J'y apprends en profondeur l'informatique et à concevoir des applications graphiques."
       },
       "2": {
         "title": "Bac Général",
         "school": "Lycée La Chartreuse",
-        "details": "Spécialités scientifiques (Mathématiques, NSI et Physique), ce qui m'a permis de construire un raisonnement et de découvrir les bases de la programmation en Python."
+        "details": "Spécialités scientifiques (Mathématiques, NSI et Physique) qui m'ont permis de construire un esprit logique et de découvrir les bases de l'informatique."
       }
     }
   },
   "projects": {
     "page-title": "Projets",
     "title": "Projets",
-    "description": "Les travaux universitaires, personnels ou même professionnels dont je suis le plus fier! Cliquez dessus pour avoir un détail de la conception jusqu'à la réalisation. La plupart sont aussi disponibles sur <github>Github</github>",
+    "description": "Les travaux universitaires, personnels ou même professionnels dont je suis le plus fier! Appuyez dessus pour avoir un détail du travail réalisé. La plupart sont aussi disponibles sur <github>Github</github>",
     "category": "Projets",
     "next-button": "Contactez Moi",
 
@@ -237,7 +237,7 @@
   "contact": {
     "page-title": "Contact",
     "title": "Parlons-en",
-    "description": "Un projet ? Une question ? Ou juste envie d’échanger ? Je suis toujours partant pour parler de tout et de rien",
+    "description": "Un projet, une question ou juste envie d’échanger ? Je suis toujours partant pour discutter",
     "next-button": "Revenir Au Début",
     "form-header": "Envoyer un message",
     "name-placeholder": "Votre nom",
@@ -247,7 +247,7 @@
     "sending": "Envoi...",
     "sent": "Message envoyé !",
     "info-header": "Informations",
-    "info-text": "Je réponds à chaque message donc n'hésitez pas à m'envoyer un message",
+    "info-text": "Je réponds à chaque message personnellement :)",
     "email-label": "Adresse  email",
     "location-label": "Localisation",
     "location-value": "France, Le Puy-en-Velay"

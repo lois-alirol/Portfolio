@@ -44,7 +44,7 @@ export interface Project {
 }
 
 export const getProjects = (t: (key: string) => string): Project[] => [
-  {
+  /*{
     id: "flexbans",
     title: 'FlexBans',
     image: `${BASE_PATH}/images/projects/flexbans.webp`,
@@ -213,5 +213,5 @@ export const getProjects = (t: (key: string) => string): Project[] => [
       'https://placehold.co/600x400/1a1a1a/ffffff?text=Transcript+Example',
       'https://placehold.co/600x400/1a1a1a/ffffff?text=Admin+Commands',
     ],
-  },
+  },*/
 ];
