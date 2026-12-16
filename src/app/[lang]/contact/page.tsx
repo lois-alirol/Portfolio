@@ -7,6 +7,7 @@ import React, { useState } from "react";
 import emails from '@emailjs/browser';
 import NextLink from "@/components/common/NextLink";
 import {useTranslation} from "react-i18next";
+import {FaExternalLinkAlt} from "react-icons/fa";
 
 export default function Page() {
     const { t } = useTranslation();
@@ -44,7 +45,7 @@ export default function Page() {
                     from_email: formData.email,
                     message: formData.message,
                 },
-                    'PNSOWKX7PAEfELwwa'
+                'PNSOWKX7PAEfELwwa'
             );
 
             localStorage.setItem("5GDBhf63Bdfhey63Gfhst9Y27RKslfbzg53hfj?/jfye.urfn", now.toString());
@@ -63,74 +64,67 @@ export default function Page() {
                 <h1 className="contact-title">{t("contact.title")}</h1>
                 <p className="contact-description">{t("contact.description")}</p>
 
-                <section className="contact-columns-container">
-                    <div className="column column-left">
-                        <h3 className="section-header">{t("contact.form-header")}</h3>
-                        <form className="contact-form" onSubmit={handleSubmit}>
-                            <div className="input-group">
-                                <input
-                                    type="text"
-                                    name="name"
-                                    placeholder={t("contact.name-placeholder")}
-                                    value={formData.name}
-                                    onChange={handleChange}
-                                    required
-                                />
-                            </div>
-                            <div className="input-group">
-                                <input
-                                    type="email"
-                                    name="email"
-                                    placeholder={t("contact.email-placeholder")}
-                                    value={formData.email}
-                                    onChange={handleChange}
-                                    required
-                                />
-                            </div>
-                            <div className="input-group">
-                                <textarea
-                                    name="message"
-                                    placeholder={t("contact.message-placeholder")}
-                                    rows={6}
-                                    value={formData.message}
-                                    onChange={handleChange}
-                                    required
-                                />
-                            </div>
-
-                            {errorMessage && (
-                                <div className="error-message">
-                                    <span className="error-icon">!</span>
-                                    {errorMessage}
-                                </div>
-                            )}
-
-                            <button type="submit" className={`submit-btn ${status}`}>
-                                {status === 'sending' ? t("contact.sending")
-                                    : status === 'success' ? t("contact.sent")
-                                    : t("contact.submit")}
-                            </button>
-                        </form>
+                <h3 className="section-header">{t("contact.form-header")}</h3>
+                <form className="contact-form" onSubmit={handleSubmit}>
+                    <div className="input-group">
+                        <input
+                            type="text"
+                            name="name"
+                            placeholder={t("contact.name-placeholder")}
+                            value={formData.name}
+                            onChange={handleChange}
+                            required
+                        />
                     </div>
-                    <div className="column column-right">
-                        <h3 className="section-header">{t("contact.info-header")}</h3>
-                        <p className="info-text">{t("contact.info-text")}</p>
+                    <div className="input-group">
+                        <input
+                            type="email"
+                            name="email"
+                            placeholder={t("contact.email-placeholder")}
+                            value={formData.email}
+                            onChange={handleChange}
+                            required
+                        />
+                    </div>
+                    <div className="input-group">
+                        <textarea
+                            name="message"
+                            placeholder={t("contact.message-placeholder")}
+                            rows={6}
+                            value={formData.message}
+                            onChange={handleChange}
+                            required
+                        />
+                    </div>
 
-                        <div className="contact-details">
-                            <div className="detail-item">
-                                <span className="label">{t("contact.email-label")}</span>
-                                <a href="mailto:contact@loisalirol.com" className="value email-marker">
-                                    contact@loisalirol.com
-                                </a>
-                            </div>
-
-                            <div className="detail-item">
-                                <span className="label">{t("contact.location-label")}</span>
-                                <span className="value">{t("contact.location-value")}</span>
-                            </div>
+                    {errorMessage && (
+                        <div className="error-message">
+                            <span className="error-icon">!</span>
+                            {errorMessage}
                         </div>
-                    </div>
-                </section>
+                    )}
+
+                    <button type="submit" className={`submit-btn ${status}`}>
+                        {status === 'sending' ? t("contact.sending")
+                            : status === 'success' ? t("contact.sent")
+                                : t("contact.submit")}
+                    </button>
+                </form>
+
+                <div className="separator">
+                    <span>OU</span>
+                </div>
+
+                <div className="contact-direct">
+                    <span className="label">
+                        Vous pouvez également me contacter par email :
+                    </span>
+
+                    <a href="mailto:contact@loisalirol.com" className="email-link">
+                        <span className="email-marker">contact@loisalirol.com</span>
+                        <FaExternalLinkAlt />
+                    </a>
+                </div>
             </main>
 
             <NextLink pathname="/" labelKey="contact.next-button"/>

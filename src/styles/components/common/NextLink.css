@@ -1,48 +1,48 @@
 .next-link {
-  position: fixed;
-  bottom: 25px;
-  right: 25px;
-  z-index: 30;
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 30;
 
-  display: flex;
-  flex-direction: row;
-  padding: 4px 12px;
-  gap: 12px;
-  color: black;
-  font-family: 'Poppins', sans-serif;
-  text-transform: uppercase;
-  background: white;
-  border-radius: 4px;
-  transition: all 0.2s ease;
-  align-items: center;
-  animation: button-pulse 2.5s ease-in-out infinite;
-}
-
-.next-link:hover {
-  color: black;
+    display: flex;
+    flex-direction: row;
+    padding: 4px 12px;
+    gap: 12px;
+    color: var(--color-black);
+    font-family: 'Poppins', sans-serif;
+    text-transform: uppercase;
+    background: var(--color-white);
+    border-radius: 4px;
+    transition: all 0.2s ease;
+    align-items: center;
+    animation: button-pulse 2.5s ease-in-out infinite;
 }
 
 .text, a {
-  z-index: 1000;
-  text-decoration: none;
-  font-size: 16px;
-  font-weight: 600;
+    z-index: 1000;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
 }
 
 .icon {
-  z-index: 1000;
+    z-index: 1000;
 }
 
 .next-link:hover {
-  transform: scale(0.98);
-  animation: none;
+    color: var(--color-black);
+}
+
+.next-link:hover {
+    transform: scale(0.98);
+    animation: none;
 }
 
 @keyframes button-pulse {
-  0%, 100% {
-    transform: scale(1);
-  }
-  50% {
-    transform: scale(1.05);
-  }
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
 }

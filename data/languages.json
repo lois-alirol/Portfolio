@@ -1,4 +1,4 @@
 {
-  "languages": ["fr", "en", "es", "de"],
-  "default": "fr"
+    "languages": ["fr", "en", "es", "de"],
+    "default": "fr"
 }

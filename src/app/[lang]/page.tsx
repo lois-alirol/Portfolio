@@ -16,7 +16,7 @@ export default function Page() {
     return (
         <>
             <main className="main-content">
-            <Hero name="LOIS ALIROL" />
+                <Hero name="LOIS ALIROL" />
                 <section className="description-container">
                     <p className="description-long">
                         <Trans

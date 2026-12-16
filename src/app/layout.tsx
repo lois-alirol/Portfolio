@@ -32,7 +32,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <html lang="fr">
             <body>
                 <TransitionContextProvider>
-                   {children}
+                    {children}
                 </TransitionContextProvider>
             </body>
         </html>

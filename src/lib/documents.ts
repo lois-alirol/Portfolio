@@ -8,7 +8,6 @@ type CdnDocument = typeof DOCUMENTS[keyof typeof DOCUMENTS];
 export const openDocument = async (document: CdnDocument) => {
     try {
         const response = await fetch(`${CDN_URL}/${document}`);
-        console.log("CDN_URL:", process.env.NEXT_PUBLIC_CDN_URL);
 
         if (!response.ok) {
             throw new Error('Failed to fetch document');

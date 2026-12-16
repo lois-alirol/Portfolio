@@ -17,7 +17,7 @@ export const isValidLanguage= (language: string) => {
 i18n
     .use(initReactI18next)
     .init({
-        debug: true,
+        debug: false,
         fallbackLng: 'fr',
         supportedLngs: LANGUAGES,
         interpolation: {

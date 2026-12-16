@@ -9,42 +9,42 @@ import Footer from "@/components/common/Footer";
 import { useTransition } from "@/hook/useTransition";
 
 function ShellContent({ children }: { children: React.ReactNode }) {
-  const { isTransitioning, navigateWithTransition } = useTransition();
+    const { isTransitioning, navigateWithTransition } = useTransition();
 
-  useEffect(() => {
-    const handler = (e: Event) => {
-      const customEvent = e as CustomEvent<{ href?: string }>;
-      if (customEvent.detail?.href) {
-        navigateWithTransition(customEvent.detail.href);
-      }
-    };
-    window.addEventListener("trigger-page-transition", handler);
-    return () => window.removeEventListener("trigger-page-transition", handler);
-  }, [navigateWithTransition]);
+    useEffect(() => {
+        const handler = (e: Event) => {
+            const customEvent = e as CustomEvent<{ href?: string }>;
+            if (customEvent.detail?.href) {
+                navigateWithTransition(customEvent.detail.href);
+            }
+        };
+        window.addEventListener("trigger-page-transition", handler);
+        return () => window.removeEventListener("trigger-page-transition", handler);
+    }, [navigateWithTransition]);
 
-  return (
-    <>
-      <PageTransition show={isTransitioning} />
-      <CustomCursor />
-      <Navbar />
-        <main
-            className={`main-content${
+    return (
+        <>
+            <PageTransition show={isTransitioning} />
+            <CustomCursor />
+            <Navbar />
+            <main
+                className={`main-content${
                 isTransitioning ? " transitioning" : ""
-            }`}
-        >
-            {children}
-        </main>
-      <Footer />
-    </>
-  );
+                    }`}
+            >
+                {children}
+            </main>
+            <Footer />
+        </>
+    );
 }
 
 export default function RouteTransitionShell({
-  children,
+    children,
 }: {
-  children: React.ReactNode;
+    children: React.ReactNode;
 }) {
-  return (
-      <ShellContent>{children}</ShellContent>
-  );
+    return (
+        <ShellContent>{children}</ShellContent>
+    );
 }

@@ -23,8 +23,8 @@ const Typewriter: React.FC = () => {
 
     return (
         <p className="description">
-        {textToType.substring(0, subIndex)}
-        {!isFinished && <span className="blinking-cursor">|</span>}
+            {textToType.substring(0, subIndex)}
+            {!isFinished && <span className="blinking-cursor">|</span>}
         </p>
     );
 };

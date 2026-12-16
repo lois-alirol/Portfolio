@@ -23,12 +23,12 @@ export default function Page() {
                 </div>
 
                 <p className="notfound-description">
-                  {t("404-error.description")}
+                    {t("404-error.description")}
                 </p>
 
                 <TransitionLink href="/public" className="notfound-link">
-                  <FaCode/>
-                  {t("404-error.button")}
+                    <FaCode/>
+                    {t("404-error.button")}
                 </TransitionLink>
             </main>
         </>
