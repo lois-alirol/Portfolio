@@ -19,7 +19,7 @@
     font-family: 'Poppins', sans-serif;
     font-size: clamp(6rem, 18vw, 14rem);
     font-weight: 600;
-    color: var(--color-white);
+    color: var(--color-text-primary);
     letter-spacing: -0.05em;
     line-height: 1;
     pointer-events: none;
@@ -31,7 +31,7 @@
     font-weight: 500;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--color-white-90);
+    color: var(--color-text-error-page-subtitle);
     margin-top: -10px;
 }
 
@@ -40,7 +40,7 @@
     font-family: 'Poppins', sans-serif;
     font-size: 1.05rem;
     line-height: 1.8;
-    color: var(--color-white-60);
+    color: var(--color-text-secondary);
 }
 
 .notfound-link {
@@ -54,16 +54,16 @@
     font-size: 0.95rem;
     letter-spacing: 0.15em;
     text-transform: uppercase;
-    color: var(--color-white);
+    color: var(--color-text-primary);
     text-decoration: none;
-    border: 2px solid var(--color-white);
+    border: 2px solid var(--color-text-primary);
     overflow: hidden;
     transition: all 0.35s ease;
 }
 
 .notfound-link::before {
-    border: 2px solid var(--color-primary);
-    filter: drop-shadow(0 0 6px var(--color-highlight-blue-50));
+    border: 2px solid var(--color-accent);
+    filter: drop-shadow(0 0 6px var(--color-accent-glow));
 }
 
 .arrow {
@@ -73,12 +73,12 @@
 }
 
 .notfound-link:hover {
-    color: var(--color-primary);
-    border-color: var(--color-primary);
+    color: var(--color-accent);
+    border-color: var(--color-accent);
 }
 
 .notfound-link:hover {
-    color: var(--color-primary);
+    color: var(--color-accent);
 }
 
 .notfound-link:hover::before {

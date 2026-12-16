@@ -33,26 +33,14 @@
         "cv": {
             "button": "Voir mon CV"
         },
-        "description": "Mon parcours m'a permi d'obtenir certaines compétences et une manière de travailler efficace.",
+        "description": "Comment j'en suis arrivé là ?  Vous trouverez peut-être des réponses ici. Les technologies que j'utilise, mes qualités humaines mon parcours scolaire.",
         "next-button": "Mes Projets",
         "skills": {
             "title": "Mon savoir-faire",
-            "front": {
-                "title": "Front-end",
-                "description": "La partie visible d'un logiciel avec laquelle les utilisateur intéragissent"
-            },
-            "back": {
-                "title": "Back-end",
-                "description": "La partie qui gère le traitement et les échanges de données"
-            },
-            "databases": {
-                "title": "Base de données",
-                "description": "Le stockage et la gestion des données"
-            },
-            "tooling": {
-                "title": "Outils diverses",
-                "description": "Pour tester, automatiser et collaborer avec d'autres développeurs"
-            }
+            "front": "Interfaces Utilisateurs",
+            "back": "Logique Applicative",
+            "databases": "Gestion des Données",
+            "tooling": "Outils Divers"
         },
         "softskills": {
             "title": "Ma façon de travailler",

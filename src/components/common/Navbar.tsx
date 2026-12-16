@@ -71,12 +71,21 @@ const Navbar: React.FC = () => {
                 </TransitionLink>
 
                 <TransitionLink
+                    href={`/${lang}/experiences`}
+                    className={pathname.includes("/experiences") ? "current" : ""}
+                    onClick={closeMenu}
+                >
+                    {t("navbar.sections.experiences")}
+                </TransitionLink>
+
+                <TransitionLink
                     href={`/${lang}/contact`}
                     className={pathname.includes("/contact") ? "current" : ""}
                     onClick={closeMenu}
                 >
                     {t("navbar.sections.contact")}
                 </TransitionLink>
+
             </div>
 
             <div className="nav-actions">

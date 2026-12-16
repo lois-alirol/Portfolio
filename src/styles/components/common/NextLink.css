@@ -8,10 +8,10 @@
     flex-direction: row;
     padding: 4px 12px;
     gap: 12px;
-    color: var(--color-black);
+    color: var(--color-control-text);
     font-family: 'Poppins', sans-serif;
     text-transform: uppercase;
-    background: var(--color-white);
+    background: var(--color-control-background);
     border-radius: 4px;
     transition: all 0.2s ease;
     align-items: center;
@@ -30,7 +30,7 @@
 }
 
 .next-link:hover {
-    color: var(--color-black);
+    color: var(--color-control-text);
 }
 
 .next-link:hover {

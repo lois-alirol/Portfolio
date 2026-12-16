@@ -6,7 +6,7 @@ export interface Tech {
 export interface AboutDomain {
     id: string;
     title: string;
-    description: string;
+    projects: string[];
     techs: Tech[];
 }
 
@@ -28,8 +28,8 @@ export interface EducationItem {
 export const getAboutDomains = (t: (key: string) => string): AboutDomain[] => [
     {
         id: 'front',
-        title: t('about.skills.front.title'),
-        description: t('about.skills.front.description'),
+        title: t('about.skills.front'),
+        projects: ["Truc", "Machin"],
         techs: [
             { name: 'HTML', icon_url: 'https://cdn.simpleicons.org/html5' },
             { name: 'CSS', icon_url: 'https://cdn.simpleicons.org/css' },
@@ -43,21 +43,21 @@ export const getAboutDomains = (t: (key: string) => string): AboutDomain[] => [
     },
     {
         id: 'back',
-        title: t('about.skills.back.title'),
-        description: t('about.skills.back.description'),
+        title: t('about.skills.back'),
+        projects: ["Truc", "Machin"],
         techs: [
             {name: 'C++', icon_url: 'https://cdn.simpleicons.org/cplusplus'},
             {name: 'Qt Framework', icon_url: 'https://cdn.simpleicons.org/qt'},
             {name: 'Python', icon_url: 'https://cdn.simpleicons.org/python'},
-            {name: 'Java', icon_url: 'https://www.svgrepo.com/show/303388/java-4-logo.svg'},
+            {name: 'Php', icon_url: 'https://www.svgrepo.com/show/373966/php.svg'},
             {name: 'Node.JS', icon_url: 'https://cdn.simpleicons.org/nodedotjs'},
             {name: 'REST API', icon_url: 'https://cdn.simpleicons.org/openapiinitiative'},
         ]
     },
     {
         id: 'db',
-        title: t('about.skills.databases.title'),
-        description: t('about.skills.databases.description'),
+        title: t('about.skills.databases'),
+        projects: ["Truc", "Machin"],
         techs: [
             { name: 'SQL', icon_url: 'https://cdn.simpleicons.org/sqlite' },
             { name: 'MySQL', icon_url: 'https://cdn.simpleicons.org/mysql' },
@@ -69,16 +69,14 @@ export const getAboutDomains = (t: (key: string) => string): AboutDomain[] => [
     },
     {
         id: 'tooling',
-        title: t('about.skills.tooling.title'),
-        description: t('about.skills.tooling.description'),
+        title: t('about.skills.tooling'),
+        projects: ["Truc", "Machin"],
         techs: [
             { name: 'Git', icon_url: 'https://cdn.simpleicons.org/git' },
             { name: 'GitHub', icon_url: 'https://cdn.simpleicons.org/github' },
             { name: 'GitHub Actions', icon_url: 'https://cdn.simpleicons.org/githubactions' },
             { name: 'GitLab', icon_url: 'https://cdn.simpleicons.org/gitlab' },
             { name: 'Bash / Shell', icon_url: 'https://cdn.simpleicons.org/gnubash' },
-            { name: 'Maven', icon_url: 'https://cdn.simpleicons.org/apachemaven' },
-            { name: 'Gradle', icon_url: 'https://cdn.simpleicons.org/gradle' },
         ],
     },
 ];

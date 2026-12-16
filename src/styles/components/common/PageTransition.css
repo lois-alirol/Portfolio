@@ -10,7 +10,7 @@
 .page-transition .block {
     flex: 1;
     height: 100%;
-    background-color: var(--color-scrollbar-blue);
+    background-color: var(--color-transition);
 
     transform: translateY(100%);
     transition: transform 0.5s ease-in-out;

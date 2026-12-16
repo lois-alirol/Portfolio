@@ -14,13 +14,13 @@
     justify-content: space-between;
     align-items: center;
     z-index: 100;
-    background-color: var(--color-navbar-background);
+    background-color: var(--color-background-navbar);
 }
 
 .logo {
     font-family: 'Fira Code', monospace;
     font-weight: 500;
-    color: var(--color-white);
+    color: var(--color-text-primary);
     font-size: 1.1rem;
     letter-spacing: -0.5px;
     text-decoration: none;
@@ -36,7 +36,7 @@
 
 .nav-links a {
     font-family: 'Fira Code', monospace;
-    color: var(--color-white);
+    color: var(--color-text-primary);
     text-decoration: none;
     font-size: 1rem;
     transition: color 0.3s ease, opacity 0.3s ease;
@@ -50,7 +50,7 @@
     content: counter(nav-counter);
     margin-right: 15px;
     font-size: 0.7rem;
-    color: var(--color-white-15);
+    color: var(--color-text-navigation-index);
     font-weight: 400;
 }
 
@@ -64,7 +64,7 @@
 .icon-btn {
     background: none;
     border: none;
-    color: var(--color-white-40);
+    color: var(--color-text-tertiary);
     font-family: 'Fira Code', monospace;
     font-size: 0.85rem;
     transition: color 0.3s ease, opacity 0.3s ease;
@@ -84,7 +84,7 @@
 
 .lang-trigger {
     font-family: 'Fira Code', monospace;
-    color: var(--color-white-50);
+    color: var(--color-text-language-switcher);
     display: inline-flex;
     align-items: center;
     white-space: nowrap;
@@ -105,26 +105,26 @@
 }
 
 .nav-links a.current span {
-    color: var(--color-primary);
+    color: var(--color-accent);
     font-weight: 500;
     padding-bottom: 4px;
-    border-bottom: 3px solid var(--color-primary);
+    border-bottom: 3px solid var(--color-accent);
 }
 
 .nav-links:hover a {
-    color: var(--color-white-30);
+    color: var(--color-interaction-hover);
 }
 
 .nav-links a:hover {
-    color: var(--color-white);
+    color: var(--color-text-primary);
 }
 
 .icon-btn:hover {
-    color: var(--color-white);
+    color: var(--color-text-primary);
 }
 
 .lang-selector:hover .lang-trigger {
-    color: var(--color-primary);
+    color: var(--color-accent);
 }
 
 @media (max-width: 900px) {
@@ -149,7 +149,7 @@
         left: 0;
         width: 100%;
         height: 100vh;
-        background: var(--color-deep-background);
+        background: var(--color-background-mobile-menu);
         flex-direction: column;
         justify-content: center;
         align-items: center;
@@ -171,11 +171,11 @@
     }
 
     .nav-links:hover a {
-        color: var(--color-white);
+        color: var(--color-text-primary);
     }
 
     .nav-links a::before {
         font-size: 1rem;
-        color: var(--color-primary);
+        color: var(--color-accent);
     }
 }

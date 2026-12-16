@@ -10,7 +10,7 @@
     font-family: 'Poppins', sans-serif;
     font-weight: 600;
     font-size: clamp(6rem, 10vw, 10rem);
-    color: var(--color-white);
+    color: var(--color-text-primary);
     letter-spacing: -0.02em;
     pointer-events: none;
     white-space: nowrap;
@@ -22,7 +22,7 @@
     font-family: 'Poppins', sans-serif;
     font-size: 1.6rem;
     font-weight: 500;
-    color: var(--color-white);
+    color: var(--color-text-primary);
     margin-top: -30px;
     letter-spacing: 0.1em;
     display: -webkit-box;

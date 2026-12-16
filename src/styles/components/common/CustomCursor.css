@@ -1,7 +1,7 @@
 .cursor-dot {
-    width: 6px;
-    height: 6px;
-    background: var(--color-white);
+    width: 16px;
+    height: 16px;
+    background: var(--color-text-primary);
     border-radius: 50%;
     position: fixed;
     top: 0;
@@ -9,36 +9,24 @@
     margin-top: -3px;
     margin-left: -3px;
     pointer-events: none;
-    z-index: 1000001;
-    will-change: transform;
-    transition: width 0.2s ease, height 0.2s ease, background-color 0.2s ease, margin 0.2s ease;
+    z-index: 67676767;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .cursor-dot.hovering {
-    width: 12px;
-    height: 12px;
-    margin-top: -6px;
-    margin-left: -6px;
-    background-color: var(--color-primary);
+    width: 32px;
+    height: 32px;
+    background-color: transparent;
 }
 
-.cursor-follower {
-    width: 40px;
-    height: 40px;
-    border: 1px solid var(--color-white-30);
-    border-radius: 50%;
-    position: fixed;
-    top: 0;
-    left: 0;
-    margin-top: -20px;
-    margin-left: -20px;
-    pointer-events: none;
-    z-index: 1000000;
-    will-change: transform;
-    transition: opacity 0.3s ease, border-color 0.3s ease;
+.cursor-icon {
+    opacity: 0;
+    transition: opacity 0.3s ease;
 }
 
-.cursor-follower.hovering {
-    opacity: 0.5;
-    border-color: var(--color-primary);
+.cursor-dot.hovering .cursor-icon {
+    opacity: 1;
+    color: var(--color-cursor);
 }

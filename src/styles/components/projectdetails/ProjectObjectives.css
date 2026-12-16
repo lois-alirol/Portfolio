@@ -12,9 +12,9 @@
 }
 
 .objective-card {
-    background: var(--color-surface);
-    border: 2px solid var(--color-white-06);
-    color: var(--color-white-60);
+    background: var(--color-background-surface);
+    border: 2px solid var(--color-border-subtle);
+    color: var(--color-text-secondary);
     padding: 16px;
     border-radius: 4px;
     transition: transform 0.3s ease;

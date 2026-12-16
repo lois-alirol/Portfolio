@@ -12,13 +12,15 @@ import { useTitle } from "@/hook/useTitle";
 import Image from "next/image";
 import {Trans, useTranslation} from "react-i18next";
 import NextLink from "@/components/common/NextLink";
+import TransitionLink from "@/components/common/TransitionLink";
 
 import "@/styles/pages/About.css";
-import {FaPaperclip} from "react-icons/fa";
+import {FaExternalLinkAlt, FaLink, FaPaperclip} from "react-icons/fa";
 import {openDocument} from "@/lib/documents";
+import {FaArrowRightLong} from "react-icons/fa6";
 
 export default function Page() {
-    const { t } = useTranslation();
+    const { t, i18n } = useTranslation();
 
     useTitle(`${t("about.page-title")} | Loïs Alirol`);
 
@@ -112,7 +114,7 @@ export default function Page() {
                         onMouseLeave={handleCvButtonLeave}
                         onClick={handleOpenCV}
                     >
-                        <FaPaperclip size={24}/>
+                        <FaPaperclip className="cv-button-icon" size={22}/>
                         <span className={`cv-button-text ${cvButtonActive ? "" : "hidden"}`}>{t("about.cv.button")}</span>
                     </button>
                 </header>
@@ -135,10 +137,6 @@ export default function Page() {
                                 <h3 className="about-card-title">
                                     {domain.title}
                                 </h3>
-
-                                <p className="about-card-desc">
-                                    {domain.description}
-                                </p>
                             </header>
 
                             <div className="tech-chips">
@@ -152,6 +150,19 @@ export default function Page() {
                                         />
                                         <p>{tech.name}</p>
                                     </div>
+                                ))}
+                            </div>
+                            <div className="projects-linked">
+                                <h4>Projets concernés</h4>
+                                {domain.projects.map((proj: string) => (
+                                    <TransitionLink
+                                        key={`${domain.id}-${proj}`}
+                                        href={`/${i18n.language}/projects/${proj}`}
+                                        className="projects-linked-item"
+                                    >
+                                        <FaLink />
+                                        <span className="text">{proj}</span>
+                                    </TransitionLink>
                                 ))}
                             </div>
                         </article>

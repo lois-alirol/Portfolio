@@ -21,7 +21,7 @@
 }
 
 .footer-socials a {
-    color: var(--color-white);
+    color: var(--color-text-primary);
     font-size: 1.5rem;
     opacity: 0.6;
     text-decoration: none;
@@ -31,12 +31,12 @@
 
 .footer-socials a:hover {
     opacity: 1;
-    color: var(--color-primary);
+    color: var(--color-accent);
     transform: translateY(-2px);
 }
 
 .footer-copyright {
     font-size: 0.75rem;
-    color: var(--color-white-40);
+    color: var(--color-text-tertiary);
     letter-spacing: 1px;
 }

@@ -1,51 +1,59 @@
 @import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css');
-
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap');
 
 :root {
-    --palette-forest-green: #1B3B27;
-    --palette-moss-green: #2D4C35;
-    --palette-sage-forest: #436D4A;
-    --palette-muted-sage: #65825D;
-    --palette-warm-ivory: #F2E7C5;
-    --color-page-background: #090807;
-    --color-deep-background: #080706;
-    --color-navbar-background: #0A0908;
-    --color-surface: #131210;
-    --color-surface-raised: #201F1D;
-    --color-text-subtle: #808283;
-    --color-white: #EAE8E2;
-    --color-black: #000;
+    --color-background-page: #f7f5ef;
+    --color-background-navbar: #f7f5ef;
+    --color-background-mobile-menu: #eae8e0;
+    --color-background-surface: #f0eee7;
+    --color-background-surface-raised: #e7e5dc;
+
+    --color-text-primary: #242420;
+    --color-text-secondary: rgba(36, 36, 32, 0.7);
+    --color-text-card-description: rgba(36, 36, 32, 0.65);
+    --color-text-emphasis: rgba(36, 36, 32, 0.85);
+    --color-text-error-page-subtitle: rgba(36, 36, 32, 0.9);
+    --color-text-gallery-control: rgba(36, 36, 32, 0.92);
+    --color-text-muted: #77766F;
+    --color-text-navigation-index: rgba(36, 36, 32, 0.18);
+    --color-text-tertiary: rgba(36, 36, 32, 0.45);
+    --color-text-language-switcher: rgba(36, 36, 32, 0.55);
+    --color-text-contact-divider: #aaa79c;
+    --color-text-contact-label: #77766F;
+
+    --color-control-background: #242420;
+    --color-control-text: #f7f5ef;
+    --color-scrollbar-track: #eae8e0;
     --color-transparent: transparent;
-    --color-primary: var(--palette-sage-forest);
-    --color-primary-selection: #436D4A24;
-    --color-primary-overlay: #436D4AA1;
-    --color-scrollbar-blue: var(--palette-forest-green);
-    --color-pale-blue: var(--palette-warm-ivory);
-    --color-light-blue: var(--palette-muted-sage);
-    --color-blue-hover: var(--palette-muted-sage);
-    --color-blue-active: var(--palette-moss-green);
-    --color-error: #ff4e4e;
-    --color-success: #4ade80;
-    --color-success-contrast: #004d26;
-    --color-white-04: rgba(234, 232, 226, 0.04);
-    --color-white-06: rgba(234, 232, 226, 0.06);
-    --color-white-15: rgba(234, 232, 226, 0.15);
-    --color-white-22: rgba(234, 232, 226, 0.22);
-    --color-white-30: rgba(234, 232, 226, 0.3);
-    --color-white-40: rgba(234, 232, 226, 0.4);
-    --color-white-50: rgba(234, 232, 226, 0.5);
-    --color-white-58: rgba(234, 232, 226, 0.58);
-    --color-white-60: rgba(234, 232, 226, 0.6);
-    --color-white-80: rgba(234, 232, 226, 0.8);
-    --color-white-90: rgba(234, 232, 226, 0.9);
-    --color-white-92: rgba(234, 232, 226, 0.92);
-    --color-black-35: rgba(0, 0, 0, 0.35);
-    --color-black-50: rgba(0, 0, 0, 0.5);
-    --color-black-90: rgba(0, 0, 0, 0.9);
-    --color-highlight-blue-50: rgba(67, 109, 74, 0.5);
-    --color-highlight-blue-90: rgba(67, 109, 74, 0.9);
+
+    --color-accent: #5D8458;
+    --color-accent-selection: #5D845824;
+    --color-accent-link-highlight: #5D8458A1;
+    --color-accent-glow: rgba(93, 132, 88, 0.35);
+    --color-focus-outline: rgba(93, 132, 88, 0.9);
+
+    --color-error-highlight: #C94C43;
+    --color-success-highlight: #477A4B;
+    --color-success-text: #f0eee7;
+
+    --color-grid-line: rgba(36, 36, 32, 0.06);
+    --color-border-subtle: rgba(36, 36, 32, 0.1);
+    --color-interaction-hover: rgba(36, 36, 32, 0.12);
+    --color-control-hover-overlay: rgba(36, 36, 32, 0.08);
+    --color-gallery-navigation-shade: rgba(36, 36, 32, 0.35);
+    --color-project-hero-shadow: rgba(36, 36, 32, 0.2);
+    --color-gallery-backdrop: rgba(36, 36, 32, 0.9);
+    --color-divider-line: #d3d0c6;
+
+    --color-scrollbar-thumb: #242420;
+    --color-scrollbar-track-hover: #e7e5dc;
+    --color-scrollbar-hover: #7B9F71;
+    --color-scrollbar-thumb-active: #365638;
+
+    --color-transition: #365638;
+    --color-cursor: #365638
 }
+
 
 * {
     margin: 0;
@@ -57,8 +65,8 @@
 html, body, #root {
     width: 100%;
     min-height: 100%;
-    background-color: var(--color-page-background);
-    color: var(--color-white);
+    background-color: var(--color-background-page);
+    color: var(--color-text-primary);
     overflow-x: hidden;
 }
 
@@ -68,9 +76,9 @@ html, body, #root {
     flex-direction: column;
     position: relative;
     background-image:
-    linear-gradient(var(--color-white-04) 4px, var(--color-transparent) 4px),
-    linear-gradient(90deg, var(--color-white-04) 4px, var(--color-transparent) 4px);
-    background-size: 120px 120px, 120px 120px;
+    linear-gradient(var(--color-grid-line) 2px, var(--color-transparent) 2px),
+    linear-gradient(90deg, var(--color-grid-line) 2px, var(--color-transparent) 2px);
+    background-size: 180px 180px, 180px 180px;
     background-attachment: fixed;
 }
 
@@ -93,17 +101,17 @@ html, body, #root {
 }
 
 .blue-text {
-    color: var(--color-primary);
+    color: var(--color-accent);
 }
 
 ::selection {
-    background: var(--color-primary-selection);
-    color: var(--color-white);
+    background: var(--color-accent-selection);
+    color: var(--color-text-primary);
 }
 
 * {
     scrollbar-width: thin;
-    scrollbar-color: var(--color-scrollbar-blue) var(--color-transparent);
+    scrollbar-color: var(--color-scrollbar-thumb) var(--color-transparent);
 }
 
 *::-webkit-scrollbar {
@@ -112,31 +120,31 @@ html, body, #root {
 }
 
 *::-webkit-scrollbar-track {
-    background-color: var(--color-black);
+    background-color: var(--color-scrollbar-track);
     border-radius: 8px;
     padding: 1px;
 }
 
 *::-webkit-scrollbar-track:hover {
-    background-color: var(--color-pale-blue);
+    background-color: var(--color-scrollbar-track-hover);
 }
 
 *::-webkit-scrollbar-track:active {
-    background-color: var(--color-light-blue);
+    background-color: var(--color-scrollbar-hover);
 }
 
 *::-webkit-scrollbar-thumb {
-    background-color: var(--color-scrollbar-blue);
+    background-color: var(--color-scrollbar-thumb);
     border-radius: 8px;
     min-height: 10px;
 }
 
 *::-webkit-scrollbar-thumb:hover {
-    background-color: var(--color-blue-hover);
+    background-color: var(--color-scrollbar-hover);
 }
 
 *::-webkit-scrollbar-thumb:active {
-    background-color: var(--color-blue-active);
+    background-color: var(--color-scrollbar-thumb-active);
 }
 
 *::-webkit-scrollbar-button {

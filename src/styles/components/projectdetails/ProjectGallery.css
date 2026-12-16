@@ -3,7 +3,7 @@
     margin-bottom: 30px;
     position: relative;
     display: inline-block;
-    color: var(--color-white);
+    color: var(--color-text-primary);
 }
 
 .gallery-grid {
@@ -44,7 +44,7 @@
 .gallery-modal {
     position: fixed;
     inset: 0;
-    background: var(--color-black-90);
+    background: var(--color-gallery-backdrop);
 
     z-index: 999999;
 
@@ -83,11 +83,11 @@
     height: 44px;
     border: none;
 
-    color: var(--color-white);
+    color: var(--color-text-primary);
 }
 
 .gallery-modal__close:hover {
-    background: var(--color-white-22);
+    background: var(--color-control-hover-overlay);
 }
 
 .gallery-modal__nav {
@@ -102,10 +102,10 @@
     border: 0;
     padding: 0;
 
-    color: var(--color-white-92);
+    color: var(--color-text-gallery-control);
     background: linear-gradient(
         to right,
-        var(--color-black-35),
+        var(--color-gallery-navigation-shade),
         var(--color-transparent)
     );
 
@@ -128,7 +128,7 @@
 
     background: linear-gradient(
         to left,
-        var(--color-black-35),
+        var(--color-gallery-navigation-shade),
         var(--color-transparent)
     );
 }
@@ -142,7 +142,7 @@
 }
 
 .gallery-modal__nav:focus-visible {
-    outline: 2px solid var(--color-highlight-blue-90);
+    outline: 2px solid var(--color-focus-outline);
     outline-offset: 3px;
 }
 

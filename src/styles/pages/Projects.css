@@ -1,6 +1,6 @@
 .projects-page {
     min-height: 100vh;
-    color: var(--color-white);
+    color: var(--color-text-primary);
     font-family: 'Poppins', sans-serif;
     position: relative;
     z-index: 1;
@@ -17,13 +17,13 @@
 .projects-description {
     font-size: 1.15rem;
     line-height: 1.7;
-    color: var(--color-white-60);
+    color: var(--color-text-secondary);
     max-width: 900px;
     margin-bottom: 80px;
 }
 
 .github-link {
-    color: var(--color-white);
+    color: var(--color-text-primary);
     text-transform: uppercase;
 }
 

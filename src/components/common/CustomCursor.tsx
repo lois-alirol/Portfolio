@@ -3,58 +3,45 @@
 
 import React, { useEffect, useRef } from "react";
 import "@/styles/components/common/CustomCursor.css";
+import {PiCursorClickFill} from "react-icons/pi";
 
 const CustomCursor: React.FC = () => {
     const dotRef = useRef<HTMLDivElement>(null);
-    const followerRef = useRef<HTMLDivElement>(null);
+
+    const handleMouseDown = () => dotRef.current?.classList.add("clicking");
+    const handleMouseUp = () => dotRef.current?.classList.remove("clicking");
 
     useEffect(() => {
-        if ("ontouchstart" in window || navigator.maxTouchPoints > 0) return;
-
-        let mouse = { x: 0, y: 0 };
-        const follower = { x: 0, y: 0 };
-        let rafId: number;
+        if (window.matchMedia("(hover: none)").matches) return;
 
         const handleMouseMove = (e: MouseEvent) => {
-            mouse = { x: e.clientX, y: e.clientY };
-
             const target = e.target as HTMLElement;
             const hovering = !!target.closest(
                 '[data-cursor="pointer"], a, button'
             );
 
-            dotRef.current!.style.transform = `translate(${mouse.x}px, ${mouse.y}px)`;
-            dotRef.current!.classList.toggle("hovering", hovering);
-            followerRef.current!.classList.toggle("hovering", hovering);
-        };
+            if (!dotRef.current) return;
 
-        const animate = () => {
-            follower.x += (mouse.x - follower.x) * 0.15;
-            follower.y += (mouse.y - follower.y) * 0.15;
-
-            followerRef.current!.style.transform = `translate(${follower.x}px, ${follower.y}px)`;
-
-            rafId = requestAnimationFrame(animate);
+            dotRef.current.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+            dotRef.current.classList.toggle("hovering", hovering);
         };
 
         window.addEventListener("mousemove", handleMouseMove);
-        rafId = requestAnimationFrame(animate);
-
-        return () => {
-            window.removeEventListener("mousemove", handleMouseMove);
-            cancelAnimationFrame(rafId);
-        };
+        window.addEventListener("mousedown", handleMouseDown);
+        window.addEventListener("mouseup", handleMouseUp);
     }, []);
 
-    if (typeof window !== "undefined" && ("ontouchstart" in window || navigator.maxTouchPoints > 0)) {
+    if (
+        typeof window !== "undefined" &&
+        window.matchMedia("(hover: none)").matches
+    ) {
         return null;
     }
 
     return (
-        <>
-            <div ref={dotRef} className="cursor-dot" />
-            <div ref={followerRef} className="cursor-follower" />
-        </>
+        <div ref={dotRef} className="cursor-dot">
+            <PiCursorClickFill className="cursor-icon" size={24} />
+        </div>
     );
 };
 

@@ -9,14 +9,14 @@
 
 .description-long {
     font-family: 'Poppins', sans-serif;
-    color: var(--color-white-60);
+    color: var(--color-text-secondary);
     font-size: 1.1rem;
     line-height: 1.8;
     text-align: justify;
 }
 
 .description-links {
-    color: var(--color-white);
+    color: var(--color-text-primary);
     font-weight: 600;
     font-size: 1rem;
     text-decoration: none;
